@@ -1,10 +1,10 @@
-# 🚀 Capstone Agents HR — AI-Powered Multi-Agent Recruitment & Talent Intelligence Platform
+#  Agents HR — AI-Powered Multi-Agent Recruitment & Talent Intelligence Platform
 
 An intelligent, autonomous multi-agent recruitment system that streamlines end-to-end talent acquisition — from resume parsing, semantic talent search, and real-time interactive AI candidate interviews, to predictive scoring and data-driven hiring decisions.
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Key Features](#-key-features)
@@ -21,25 +21,25 @@ An intelligent, autonomous multi-agent recruitment system that streamlines end-t
 
 ---
 
-## 🌟 Overview
+##  Overview
 
-**Capstone Agents HR** transforms traditional recruitment pipelines into autonomous, collaborative AI workflows. Powered by modern LLM orchestration, vector similarity search, and dynamic state graphs, the platform assists HR teams and hiring managers in identifying top talent faster with objectivity and depth.
-
----
-
-## ✨ Key Features
-
-- 📄 **Automated Resume Parsing & Intelligence**: Extracts candidate contact details, skills, experience, education, and computes relevance match scores against job profiles.
-- 🔍 **Knowledge Retrieval & Semantic Search (RAG)**: Integrates ChromaDB vector database and sentence transformers to enable deep semantic candidate discovery and job matching.
-- 🎙️ **Interactive AI Interview Agent**: Conducts adaptive, multi-turn technical & behavioral interviews with live transcript evaluation and progressive difficulty adjustments.
-- 📊 **Predictive Decision & Scoring Engine**: Evaluates interview transcripts, coding proficiency, and behavioral alignment to generate detailed hiring recommendations.
-- 💬 **Candidate Engagement Agent**: Automates personalized communication, status notifications, and candidate scheduling workflows.
-- 🧠 **Contextual Memory Agent**: Retains cross-session candidate state and interview history for consistent evaluation.
-- 💻 **Modern HR Dashboard**: Intuitive, responsive web application built with React, Vite, and Tailwind CSS for HR management and candidate portal.
+**Agents HR** transforms traditional recruitment pipelines into autonomous, collaborative AI workflows. Powered by modern LLM orchestration, vector similarity search, and dynamic state graphs, the platform assists HR teams and hiring managers in identifying top talent faster with objectivity and depth.
 
 ---
 
-## 🤖 Multi-Agent Architecture
+##  Key Features
+
+-  **Automated Resume Parsing & Intelligence**: Extracts candidate contact details, skills, experience, education, and computes relevance match scores against job profiles.
+-  **Knowledge Retrieval & Semantic Search (RAG)**: Integrates ChromaDB vector database and sentence transformers to enable deep semantic candidate discovery and job matching.
+-  **Interactive AI Interview Agent**: Conducts adaptive, multi-turn technical & behavioral interviews with live transcript evaluation and progressive difficulty adjustments.
+-  **Predictive Decision & Scoring Engine**: Evaluates interview transcripts, coding proficiency, and behavioral alignment to generate detailed hiring recommendations.
+-  **Candidate Engagement Agent**: Automates personalized communication, status notifications, and candidate scheduling workflows.
+-  **Contextual Memory Agent**: Retains cross-session candidate state and interview history for consistent evaluation.
+-  **Modern HR Dashboard**: Intuitive, responsive web application built with React, Vite, and Tailwind CSS for HR management and candidate portal.
+
+---
+
+##  Multi-Agent Architecture
 
 ```
                                ┌────────────────────────┐
@@ -68,7 +68,7 @@ An intelligent, autonomous multi-agent recruitment system that streamlines end-t
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Backend
 - **Framework**: FastAPI (Python 3.10+)
@@ -87,7 +87,7 @@ An intelligent, autonomous multi-agent recruitment system that streamlines end-t
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Capstone_Agents_HR/
@@ -128,7 +128,7 @@ Capstone_Agents_HR/
 
 ---
 
-## ⚡ Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -139,7 +139,7 @@ Capstone_Agents_HR/
 
 ---
 
-### 🐍 Backend Setup
+###  Backend Setup
 
 1. **Navigate to the backend directory**:
    ```bash
@@ -178,7 +178,7 @@ Capstone_Agents_HR/
 
 ---
 
-### ⚛️ Frontend Setup
+###  Frontend Setup
 
 1. **Open a new terminal and navigate to the frontend directory**:
    ```bash
@@ -198,7 +198,7 @@ Capstone_Agents_HR/
 
 ---
 
-## ⚙️ Environment Configuration
+##  Environment Configuration
 
 Create a `.env` file in the `backend/` directory based on `backend/.env.example`:
 
@@ -214,7 +214,7 @@ Create a `.env` file in the `backend/` directory based on `backend/.env.example`
 
 ---
 
-## 🚀 Pushing to GitHub
+##  Pushing to GitHub
 
 Follow these steps to initialize and push this project to your GitHub repository:
 
